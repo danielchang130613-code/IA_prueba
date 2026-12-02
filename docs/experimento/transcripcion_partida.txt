@@ -1,0 +1,128 @@
+============================================================
+          ADIVINA EL ANIMAL - IA SIMBOLICA (arbol de decision)
+============================================================
+Base inicial creada (no habia archivo valido). Se guardara en: data/base_conocimiento.json
+Animales en la base: 20 | Preguntas: 19 | Partidas historicas: 0
+
+------------------------------------------------------------
+MENU PRINCIPAL
+  1. Jugar
+  2. Ver estadisticas
+  3. Ver base de conocimiento (arbol)
+  4. Salir
+------------------------------------------------------------
+Opcion: 
+Piensa en un animal... (responde s/n)
+¿Vive en el agua? (s/n): ¿Es un mamifero marino? (s/n): ¿Es mucho mas grande que una persona? (s/n): 
+Creo que tu animal es: Delfin
+¿He acertado? (s/n): He fallado. Vamos a aprender.
+¿Que animal pensaste? ¿Que pregunta distingue a 'foca' de 'delfin'? Para 'foca', la respuesta a "¿Tiene el cuerpo cubierto de pelo y se arrastra en tierra?" es si? (s/n): 
+Aprendido: Foca ahora cuelga de "¿Tiene el cuerpo cubierto de pelo y se arrastra en tierra?".
+Base actualizada: 21 animales, 20 preguntas, altura 10.
+(Base de conocimiento guardada en disco.)
+
+------------------------------------------------------------
+MENU PRINCIPAL
+  1. Jugar
+  2. Ver estadisticas
+  3. Ver base de conocimiento (arbol)
+  4. Salir
+------------------------------------------------------------
+Opcion: 
+Piensa en un animal... (responde s/n)
+¿Vive en el agua? (s/n): ¿Es un mamifero marino? (s/n): ¿Es mucho mas grande que una persona? (s/n): ¿Tiene el cuerpo cubierto de pelo y se arrastra en tierra? (s/n): 
+Creo que tu animal es: Foca
+¿He acertado? (s/n): ¡He ganado! El arbol tiene ahora 21 animales.
+Puedes volver a jugar cuando quieras.
+
+------------------------------------------------------------
+MENU PRINCIPAL
+  1. Jugar
+  2. Ver estadisticas
+  3. Ver base de conocimiento (arbol)
+  4. Salir
+------------------------------------------------------------
+Opcion: 
+------------------------------------------------------------
+ESTADISTICAS
+------------------------------------------------------------
+  Partidas jugadas........: 2
+  Aciertos................: 1
+  Fallos..................: 1
+  Tasa de acierto.........: 50.0 %
+  Media de preguntas......: 3.50 por partida
+  Preguntas formuladas....: 7
+  Animales aprendidos.....: 1
+  Animales en la base.....: 21
+  Preguntas en el arbol...: 20
+  Altura del arbol........: 10 (ideal 5)
+  Profundidad media.......: 5.62
+  Equilibrio..............: 0.50  (1.00 = optimo, ~0 = degenerado)
+------------------------------------------------------------
+
+------------------------------------------------------------
+MENU PRINCIPAL
+  1. Jugar
+  2. Ver estadisticas
+  3. Ver base de conocimiento (arbol)
+  4. Salir
+------------------------------------------------------------
+Opcion: 
+BASE DE CONOCIMIENTO - ARBOL DE DECISION
+[P] = preguntas   [S] = animal (hoja)
+------------------------------------------------------------
+[P] ¿Vive en el agua?
+|-- SI: ¿Es un mamifero marino?
+|       |-- SI: ¿Es mucho mas grande que una persona?
+|       |       |-- SI: [ballena]
+|       |       +-- NO: ¿Tiene el cuerpo cubierto de pelo y se arrastra en tierra?
+|       |               |-- SI: [foca]
+|       |               +-- NO: [delfin]
+|       +-- NO: ¿Es un ave?
+|               |-- SI: [pinguino]
+|               +-- NO: ¿Tiene ocho brazos?
+|                       |-- SI: [pulpo]
+|                       +-- NO: ¿Tiene caparazon?
+|                               |-- SI: [tortuga marina]
+|                               +-- NO: ¿Es un pez grande con dientes afilados?
+|                                       |-- SI: [tiburon]
+|                                       +-- NO: [pez payaso]
++-- NO: ¿Vuela?
+        |-- SI: ¿Es un mamifero?
+        |       |-- SI: [murcielago]
+        |       +-- NO: ¿Es un ave rapaz?
+        |               |-- SI: [aguila]
+        |               +-- NO: [mariposa]
+        +-- NO: ¿Tiene el cuerpo cubierto de escamas secas y se arrastra sin patas?
+                |-- SI: [serpiente]
+                +-- NO: ¿Tiene plumas?
+                        |-- SI: [avestruz]
+                        +-- NO: ¿Tiene cuatro patas y es un mamifero?
+                                |-- SI: ¿Tiene trompa?
+                                |       |-- SI: [elefante]
+                                |       +-- NO: ¿Tiene el cuello muy largo?
+                                |               |-- SI: [jirafa]
+                                |               +-- NO: ¿Es un felino?
+                                |                       |-- SI: ¿Tiene melena?
+                                |                       |       |-- SI: [leon]
+                                |                       |       +-- NO: [tigre]
+                                |                       +-- NO: ¿Es un animal de compania?
+                                |                               |-- SI: ¿Ladra?
+                                |                               |       |-- SI: [perro]
+                                |                               |       +-- NO: [gato]
+                                |                               +-- NO: [caballo]
+                                +-- NO: [rana]
+------------------------------------------------------------
+Animales (21): aguila, avestruz, ballena, caballo, delfin, elefante, foca, gato, jirafa, leon, mariposa, murcielago, perro, pez payaso, pinguino, pulpo, rana, serpiente, tiburon, tigre, tortuga marina
+------------------------------------------------------------
+
+------------------------------------------------------------
+MENU PRINCIPAL
+  1. Jugar
+  2. Ver estadisticas
+  3. Ver base de conocimiento (arbol)
+  4. Salir
+------------------------------------------------------------
+Opcion: 
+Base guardada en: data/base_conocimiento.json
+Hasta la proxima. ¡El arbol crecio contigo!

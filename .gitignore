@@ -1,0 +1,20 @@
+# Maven
+target/
+cp.txt
+*.jar
+
+# Archivos de la base de conocimiento generados/corruptos en tiempo de ejecucion
+data/*.corrupto-*
+data/kb-*.tmp
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

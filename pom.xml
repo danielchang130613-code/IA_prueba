@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Adivina el animal - IA simbolica con aprendizaje incremental.
+
+  Compilacion:  mvn clean package
+  Ejecucion:    java -jar target/adivina-el-animal-1.0.0.jar
+  Pruebas:      mvn test
+
+  Serializacion: Gson 2.10.1 -> formato JSON legible/depurable (data/base_conocimiento.json).
+  Se eligio JSON sobre la serializacion nativa de Java (ObjectOutputStream) porque:
+    * es inspeccionable y editable a mano (clave para una base de conocimiento viva);
+    * sobrevive a cambios de nombre de paquete o de serialVersionUID;
+    * es portable entre versiones de la JVM y facil de versionar en Git (diffs legibles).
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>edu.adivina</groupId>
+  <artifactId>adivina-el-animal</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>Adivina el animal</name>
+  <description>Juego de consola con arbol de decision binario y aprendizaje incremental</description>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <maven.compiler.release>11</maven.compiler.release>
+    <gson.version>2.10.1</gson.version>
+    <junit.version>5.9.2</junit.version>
+  </properties>
+
+  <dependencies>
+    <!-- Serializacion del arbol y de las estadisticas en JSON -->
+    <dependency>
+      <groupId>com.google.code.gson</groupId>
+      <artifactId>gson</artifactId>
+      <version>${gson.version}</version>
+    </dependency>
+
+    <!-- Pruebas automatizadas -->
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>${junit.version}</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <finalName>adivina-el-animal-${project.version}</finalName>
+
+    <plugins>
+      <!-- Compilador: Java 11+ -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.11.0</version>
+      </plugin>
+
+      <!-- Tests con JUnit 5 -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.1.2</version>
+      </plugin>
+
+      <!-- JAR ejecutable con dependencias incluidas y Main-Class declarada -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-shade-plugin</artifactId>
+        <version>3.5.1</version>
+        <executions>
+          <execution>
+            <phase>package</phase>
+            <goals>
+              <goal>shade</goal>
+            </goals>
+            <configuration>
+              <createDependencyReducedPom>false</createDependencyReducedPom>
+              <transformers>
+                <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                  <mainClass>edu.adivina.animal.Main</mainClass>
+                </transformer>
+              </transformers>
+              <filters>
+                <filter>
+                  <artifact>*:*</artifact>
+                  <excludes>
+                    <exclude>META-INF/*.SF</exclude>
+                    <exclude>META-INF/*.DSA</exclude>
+                    <exclude>META-INF/*.RSA</exclude>
+                  </excludes>
+                </filter>
+              </filters>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+</project>

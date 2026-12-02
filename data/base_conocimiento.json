@@ -1,0 +1,248 @@
+{
+  "formato": "1.0",
+  "guardado": "2026-12-02T16:27:58.373600612",
+  "arbol": {
+    "root": {
+      "id": "n1",
+      "question": "¿Vive en el agua?",
+      "animal": null,
+      "yesChild": {
+        "id": "n2",
+        "question": "¿Es un mamifero marino?",
+        "animal": null,
+        "yesChild": {
+          "id": "n3",
+          "question": "¿Es mucho mas grande que una persona?",
+          "animal": null,
+          "yesChild": {
+            "id": "n4",
+            "question": null,
+            "animal": "ballena",
+            "yesChild": null,
+            "noChild": null
+          },
+          "noChild": {
+            "id": "n5",
+            "question": null,
+            "animal": "delfin",
+            "yesChild": null,
+            "noChild": null
+          }
+        },
+        "noChild": {
+          "id": "n6",
+          "question": "¿Es un ave?",
+          "animal": null,
+          "yesChild": {
+            "id": "n7",
+            "question": null,
+            "animal": "pinguino",
+            "yesChild": null,
+            "noChild": null
+          },
+          "noChild": {
+            "id": "n8",
+            "question": "¿Tiene ocho brazos?",
+            "animal": null,
+            "yesChild": {
+              "id": "n9",
+              "question": null,
+              "animal": "pulpo",
+              "yesChild": null,
+              "noChild": null
+            },
+            "noChild": {
+              "id": "n10",
+              "question": "¿Tiene caparazon?",
+              "animal": null,
+              "yesChild": {
+                "id": "n11",
+                "question": null,
+                "animal": "tortuga marina",
+                "yesChild": null,
+                "noChild": null
+              },
+              "noChild": {
+                "id": "n12",
+                "question": "¿Es un pez grande con dientes afilados?",
+                "animal": null,
+                "yesChild": {
+                  "id": "n13",
+                  "question": null,
+                  "animal": "tiburon",
+                  "yesChild": null,
+                  "noChild": null
+                },
+                "noChild": {
+                  "id": "n14",
+                  "question": null,
+                  "animal": "pez payaso",
+                  "yesChild": null,
+                  "noChild": null
+                }
+              }
+            }
+          }
+        }
+      },
+      "noChild": {
+        "id": "n15",
+        "question": "¿Vuela?",
+        "animal": null,
+        "yesChild": {
+          "id": "n16",
+          "question": "¿Es un mamifero?",
+          "animal": null,
+          "yesChild": {
+            "id": "n17",
+            "question": null,
+            "animal": "murcielago",
+            "yesChild": null,
+            "noChild": null
+          },
+          "noChild": {
+            "id": "n18",
+            "question": "¿Es un ave rapaz?",
+            "animal": null,
+            "yesChild": {
+              "id": "n19",
+              "question": null,
+              "animal": "aguila",
+              "yesChild": null,
+              "noChild": null
+            },
+            "noChild": {
+              "id": "n20",
+              "question": null,
+              "animal": "mariposa",
+              "yesChild": null,
+              "noChild": null
+            }
+          }
+        },
+        "noChild": {
+          "id": "n21",
+          "question": "¿Tiene el cuerpo cubierto de escamas secas y se arrastra sin patas?",
+          "animal": null,
+          "yesChild": {
+            "id": "n22",
+            "question": null,
+            "animal": "serpiente",
+            "yesChild": null,
+            "noChild": null
+          },
+          "noChild": {
+            "id": "n23",
+            "question": "¿Tiene plumas?",
+            "animal": null,
+            "yesChild": {
+              "id": "n24",
+              "question": null,
+              "animal": "avestruz",
+              "yesChild": null,
+              "noChild": null
+            },
+            "noChild": {
+              "id": "n25",
+              "question": "¿Tiene cuatro patas y es un mamifero?",
+              "animal": null,
+              "yesChild": {
+                "id": "n26",
+                "question": "¿Tiene trompa?",
+                "animal": null,
+                "yesChild": {
+                  "id": "n27",
+                  "question": null,
+                  "animal": "elefante",
+                  "yesChild": null,
+                  "noChild": null
+                },
+                "noChild": {
+                  "id": "n28",
+                  "question": "¿Tiene el cuello muy largo?",
+                  "animal": null,
+                  "yesChild": {
+                    "id": "n29",
+                    "question": null,
+                    "animal": "jirafa",
+                    "yesChild": null,
+                    "noChild": null
+                  },
+                  "noChild": {
+                    "id": "n30",
+                    "question": "¿Es un felino?",
+                    "animal": null,
+                    "yesChild": {
+                      "id": "n31",
+                      "question": "¿Tiene melena?",
+                      "animal": null,
+                      "yesChild": {
+                        "id": "n32",
+                        "question": null,
+                        "animal": "leon",
+                        "yesChild": null,
+                        "noChild": null
+                      },
+                      "noChild": {
+                        "id": "n33",
+                        "question": null,
+                        "animal": "tigre",
+                        "yesChild": null,
+                        "noChild": null
+                      }
+                    },
+                    "noChild": {
+                      "id": "n34",
+                      "question": "¿Es un animal de compania?",
+                      "animal": null,
+                      "yesChild": {
+                        "id": "n35",
+                        "question": "¿Ladra?",
+                        "animal": null,
+                        "yesChild": {
+                          "id": "n36",
+                          "question": null,
+                          "animal": "perro",
+                          "yesChild": null,
+                          "noChild": null
+                        },
+                        "noChild": {
+                          "id": "n37",
+                          "question": null,
+                          "animal": "gato",
+                          "yesChild": null,
+                          "noChild": null
+                        }
+                      },
+                      "noChild": {
+                        "id": "n38",
+                        "question": null,
+                        "animal": "caballo",
+                        "yesChild": null,
+                        "noChild": null
+                      }
+                    }
+                  }
+                }
+              },
+              "noChild": {
+                "id": "n39",
+                "question": null,
+                "animal": "rana",
+                "yesChild": null,
+                "noChild": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "estadisticas": {
+    "played": 0,
+    "hits": 0,
+    "misses": 0,
+    "totalQuestions": 0,
+    "learnedAnimals": 0
+  }
+}

@@ -1,0 +1,19 @@
+| Etapa | Animales | Preguntas | Repetidas | Altura | Prof. media | Equilibrio | Aciertos | Fallos | Tasa de acierto | Preguntas/partida |
+|-------|---------:|----------:|----------:|-------:|------------:|-----------:|---------:|-------:|----------------:|------------------:|
+| 0. Base inicial (20 animales) | 20 | 19 | 0 | 10 | 5.65 | 0.50 | 100 | 0 | 100.0 % | 5.65 |
+| 1a. Animales nuevos SIN aprender | 20 | 19 | 0 | 10 | 5.65 | 0.50 | 0 | 15 | 0.0 % | 6.80 |
+| 1b. Tras aprender 5 (solo nuevos) | 25 | 24 | 2 | 12 | 6.40 | 0.42 | 15 | 0 | 100.0 % | 8.40 |
+| 1c. Tras aprender 5 (base completa) | 25 | 24 | 2 | 12 | 6.40 | 0.42 | 75 | 0 | 100.0 % | 6.40 |
+| 2a. Animales nuevos SIN aprender | 25 | 24 | 2 | 12 | 6.40 | 0.42 | 0 | 15 | 0.0 % | 6.80 |
+| 2b. Tras aprender 10 (solo nuevos) | 30 | 29 | 3 | 12 | 6.83 | 0.42 | 15 | 0 | 100.0 % | 8.20 |
+| 2c. Tras aprender 10 (base completa) | 30 | 29 | 3 | 12 | 6.83 | 0.42 | 90 | 0 | 100.0 % | 6.83 |
+| 3a. Animales nuevos SIN aprender | 30 | 29 | 3 | 12 | 6.83 | 0.42 | 0 | 15 | 0.0 % | 5.60 |
+| 3b. Tras aprender 15 (solo nuevos) | 35 | 34 | 7 | 12 | 6.97 | 0.50 | 15 | 0 | 100.0 % | 7.00 |
+| 3c. Tras aprender 15 (base completa) | 35 | 34 | 7 | 12 | 6.97 | 0.50 | 105 | 0 | 100.0 % | 6.97 |
+| 4. Control: preguntas ambiguas | 30 | 29 | 9 | 13 | 6.90 | 0.38 | 0 | 30 | 0.0 % | 9.10 |
+
+- Fase 0: 100 aciertos de 100 partidas (100.0 %) sobre los 20 animales iniciales; 5.65 preguntas por partida; altura 10.
+- Fase 1: aprendidos [foca, koala, camello, zorro, buho]. Antes: 0/15 aciertos (0 %). Despues (lote): 15/15 (100 %), 8.40 preguntas. Base completa: 75/75 (100 %), 6.40 preguntas, altura 12, equilibrio 0.42.
+- Fase 2: aprendidos [panda, leopardo, morsa, cisne, puma]. Antes: 0/15 aciertos (0 %). Despues (lote): 15/15 (100 %), 8.20 preguntas. Base completa: 90/90 (100 %), 6.83 preguntas, altura 12, equilibrio 0.42.
+- Fase 3: aprendidos [llama, nutria, halcon, orangutan, canguro]. Antes: 0/15 aciertos (0 %). Despues (lote): 15/15 (100 %), 7.00 preguntas. Base completa: 105/105 (100 %), 6.97 preguntas, altura 12, equilibrio 0.50.
+- Fase 4: 10 animales aprendidos con la pregunta no discriminante "¿Es un animal conocido?"; aciertos sobre esos mismos animales: 0/30 (0 %), 9.10 preguntas, altura 13, equilibrio 0.38.
